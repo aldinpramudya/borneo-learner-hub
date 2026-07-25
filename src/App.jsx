@@ -6,20 +6,24 @@ import ModulAjar from './pages/ModulAjar'
 import Lkpd from './pages/Lkpd'
 import Glosarium from './pages/Glosarium'
 import ProfilPengembang from './pages/ProfilPengembang'
+import Footer from './components/Footer'
 
 function App() {
   return (
-    <>
+    <div className="flex flex-col min-h-screen">
       <Navbar />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/materi-belajar" element={<MateriBelajar />} />
-        <Route path='/modul-ajar' element={<ModulAjar/>}/>
-        <Route path="/lkpd" element={<Lkpd/>}/>
-        <Route path="/glosarium" element={<Glosarium/>}/>
-        <Route path="/profil-pengembang" element={<ProfilPengembang/>}/>
-      </Routes>
-    </>
+      <main className="flex-1">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/materi-belajar" element={<MateriBelajar />} />
+          <Route path='/modul-ajar' element={<ModulAjar/>}/>
+          <Route path="/lkpd" element={<Lkpd/>}/>
+          <Route path="/glosarium" element={<Glosarium/>}/>
+          <Route path="/profil-pengembang" element={<ProfilPengembang/>}/>
+        </Routes>
+      </main>
+      <Footer />
+    </div>
   )
 }
 
