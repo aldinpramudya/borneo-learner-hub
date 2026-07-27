@@ -28,7 +28,7 @@ export default function Navbar() {
     }`;
 
   return (
-    <nav className="relative bg-white border-b border-slate-700 z-50">
+    <nav className="relative bg-white border-b border-slate-100 z-50">
       <div className="max-w-6xl mx-auto flex items-center justify-between md:justify-center px-4 py-3">
         {/* Menu desktop & tablet, otomatis rata tengah */}
         <div className="hidden md:flex gap-1 flex-wrap justify-center">
