@@ -4,6 +4,7 @@ import Pagination from '../components/Pagination'
 
 const lkpdList = [
   {
+    slug : 'keanekaragaman-hayati',
     image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400',
     badge: 'Biologi X',
     title: 'LKPD 01: Keanekaragaman Hayati',
@@ -11,6 +12,7 @@ const lkpdList = [
       'Menganalisis berbagai tingkat keanekaragaman hayati di Indonesia serta ancaman dan...',
   },
   {
+    slug : 'ekosistem',
     image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400',
     badge: 'Biologi X',
     title: 'LKPD 02: Ekosistem',
@@ -37,7 +39,7 @@ export default function Lkpd() {
       <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8 py-8 sm:py-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-5 mb-10">
           {lkpdList.map((lkpd) => (
-            <LkpdCard key={lkpd.title} {...lkpd} />
+            <LkpdCard key={lkpd.slug} {...lkpd} />
           ))}
         </div>
 
