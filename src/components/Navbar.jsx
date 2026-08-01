@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
+import logo from "../assets/logo-borneo-learner-bg.png";
 
 const menuItems = [
   { to: "/", label: "Home", end: true },
@@ -29,9 +30,21 @@ export default function Navbar() {
 
   return (
     <nav className="relative bg-white border-b border-slate-100 z-50">
-      <div className="max-w-6xl mx-auto flex items-center justify-between md:justify-center px-4 py-3">
-        {/* Menu desktop & tablet, otomatis rata tengah */}
-        <div className="hidden md:flex gap-1 flex-wrap justify-center">
+      <div className="max-w-6xl mx-auto flex items-center justify-between px-4 py-3">
+        {/* Logo + Nama Aplikasi */}
+        <NavLink to="/" className="flex items-center gap-2 shrink-0">
+          <img
+            src={logo}
+            alt="Borneo Learner Hub"
+            className="h-9 w-9 sm:h-10 sm:w-10 object-contain"
+          />
+          <span className="font-bold text-[#2E7D32] text-sm sm:text-base leading-tight">
+            BORNEO LEARNER HUB
+          </span>
+        </NavLink>
+
+        {/* Menu desktop & tablet, rata tengah */}
+        <div className="hidden md:flex gap-1 flex-wrap justify-center flex-1">
           {menuItems.map((item) => (
             <NavLink
               key={item.to}
@@ -48,7 +61,7 @@ export default function Navbar() {
         <button
           type="button"
           onClick={() => setIsOpen((prev) => !prev)}
-          className="md:hidden p-2 text-[#1F2937]"
+          className="md:hidden p-2 text-[#1F2937] shrink-0"
           aria-label="Toggle menu"
         >
           <svg
