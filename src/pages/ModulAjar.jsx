@@ -7,6 +7,7 @@ const topics = ['Semua Topik', 'Keanekaragaman Hayati', 'Ekosistem']
 
 const modulList = [
   {
+    slug : 'keanekaragaman-hayati',
     image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400',
     category: 'Keanekaragaman Hayati',
     categoryColor: '#2E7D32',
@@ -15,6 +16,7 @@ const modulList = [
       'Mempelajari berbagai spesies flora dan fauna unik di Kalimantan serta upaya konservasi berbasis komunitas untuk menjaga...',
   },
   {
+    slug : 'ekosistem',
     image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400',
     category: 'Ekosistem',
     categoryColor: '#2563EB',
@@ -56,7 +58,7 @@ export default function ModulAjar() {
       <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8 pb-10 sm:pb-14">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5 mb-10">
           {modulList.map((modul) => (
-            <ModulAjarCard key={modul.title} {...modul} />
+            <ModulAjarCard key={modul.slug} {...modul} />
           ))}
         </div>
 
