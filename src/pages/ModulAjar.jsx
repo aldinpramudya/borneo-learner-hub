@@ -15,7 +15,7 @@ const modulList = [
       'Mempelajari berbagai spesies flora dan fauna unik di Kalimantan serta upaya konservasi berbasis komunitas untuk menjaga...',
   },
   {
-    image: 'https://images.unsplash.com/photo-1441974231531-4c2f664j2211?w=400',
+    image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400',
     category: 'Ekosistem',
     categoryColor: '#2563EB',
     title: 'Ekosistem',

@@ -11,7 +11,7 @@ const lkpdList = [
       'Menganalisis berbagai tingkat keanekaragaman hayati di Indonesia serta ancaman dan...',
   },
   {
-    image: 'https://images.unsplash.com/photo-1583912267550-d6c2ac3196c0?w=400',
+    image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400',
     badge: 'Biologi X',
     title: 'LKPD 02: Ekosistem',
     description:
@@ -24,11 +24,6 @@ export default function Lkpd() {
     <div className="bg-gray-50 min-h-full">
       {/* ---------- BREADCRUMB & HEADER ---------- */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8 pt-6 sm:pt-8">
-        <p className="text-xs text-gray-400 mb-4">
-          Beranda <span className="mx-1">/</span>
-          <span className="font-medium" style={{ color: '#2E7D32' }}>LKPD</span>
-        </p>
-
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">
           Lembar Kerja Peserta Didik
         </h1>
@@ -36,17 +31,6 @@ export default function Lkpd() {
           Kumpulan instrumen pembelajaran interaktif yang dirancang untuk membantu siswa
           Kelas X dalam menguasai konsep-konsep Biologi secara mandiri maupun berkelompok.
         </p>
-
-        <div className="flex flex-wrap gap-2">
-          <span className="flex items-center gap-1.5 text-xs font-medium text-green-700 bg-green-50 px-3 py-1.5 rounded-full">
-            <CheckCircle2 className="w-3.5 h-3.5" />
-            Terverifikasi Kurikulum Merdeka
-          </span>
-          <span className="flex items-center gap-1.5 text-xs font-medium text-blue-700 bg-blue-50 px-3 py-1.5 rounded-full">
-            <Download className="w-3.5 h-3.5" />
-            120+ Unduhan
-          </span>
-        </div>
       </section>
 
       {/* ---------- GRID LKPD (tanpa filter) ---------- */}
