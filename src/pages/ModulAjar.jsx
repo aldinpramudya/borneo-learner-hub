@@ -3,14 +3,14 @@ import ModulAjarCard from '../components/ModulAjarCard'
 import TopicFilter from '../components/TopicFilter'
 import Pagination from '../components/Pagination'
 
-const topics = ['Semua Topik', 'Keanekaragaman Hayati', 'Ekosistem', 'Perubahan Lingkungan']
+const topics = ['Semua Topik', 'Keanekaragaman Hayati', 'Ekosistem']
 
 const modulList = [
   {
     image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400',
     category: 'Keanekaragaman Hayati',
     categoryColor: '#2E7D32',
-    title: 'Pelestarian Endemik Kalimantan',
+    title: 'Keanekaragaman Hayati',
     description:
       'Mempelajari berbagai spesies flora dan fauna unik di Kalimantan serta upaya konservasi berbasis komunitas untuk menjaga...',
   },
@@ -18,41 +18,9 @@ const modulList = [
     image: 'https://images.unsplash.com/photo-1441974231531-4c2f664j2211?w=400',
     category: 'Ekosistem',
     categoryColor: '#2563EB',
-    title: 'Dinamika Sungai Mahakam',
+    title: 'Ekosistem',
     description:
       'Eksplorasi interaksi antara komponen biotik dan abiotik di sepanjang aliran sungai Mahakam, termasuk rantai makanan dan sikl...',
-  },
-  {
-    image: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=400',
-    category: 'Perubahan Lingkungan',
-    categoryColor: '#78350F',
-    title: 'Mitigasi Pencemaran Lahan',
-    description:
-      'Analisis dampak penambangan terhadap struktur tanah di Kalimantan dan strategi rehabilitasi lahan pasca-tambang melalui tekn...',
-  },
-  {
-    image: 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=400',
-    category: 'Biologi Sel',
-    categoryColor: '#2E7D32',
-    title: 'Struktur Sel Tumbuhan Lokal',
-    description:
-      'Membedah organel sel pada tanaman endemik Kalimantan seperti Kantong Semar, memahami adaptasi seluler terhadap lingkungan ekstrem.',
-  },
-  {
-    image: 'https://images.unsplash.com/photo-1637858868799-7f26a0640eb6?w=400',
-    category: 'Genetika',
-    categoryColor: '#2563EB',
-    title: 'Hereditas & Variasi Genetik',
-    description:
-      'Prinsip dasar pewarisan sifat pada makhluk hidup dan bagaimana variasi genetik berkontribusi pada kemampuan bertahan...',
-  },
-  {
-    image: 'https://images.unsplash.com/photo-1595856619767-ab739fa8a930?w=400',
-    category: 'Etnobiologi',
-    categoryColor: '#374151',
-    title: 'Pengetahuan Tradisional Dayak',
-    description:
-      'Mengkaji pemanfaatan tanaman obat oleh masyarakat Dayak dari perspektif biologi modern dan pentingnya dokumentasi...',
   },
 ]
 

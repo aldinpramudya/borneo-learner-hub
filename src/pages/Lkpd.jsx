@@ -6,30 +6,16 @@ const lkpdList = [
   {
     image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400',
     badge: 'Biologi X',
-    title: 'LKPD 01: Keanekaragaman Hayati di Kalimantan',
+    title: 'LKPD 01: Keanekaragaman Hayati',
     description:
       'Menganalisis berbagai tingkat keanekaragaman hayati di Indonesia serta ancaman dan...',
   },
   {
     image: 'https://images.unsplash.com/photo-1583912267550-d6c2ac3196c0?w=400',
     badge: 'Biologi X',
-    title: 'LKPD 02: Struktur dan Replikasi Virus',
+    title: 'LKPD 02: Ekosistem',
     description:
       'Menganalisis struktur, replikasi dan peran virus dalam kehidupan berdasarkan fakta-fakta kesehatan.',
-  },
-  {
-    image: 'https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=400',
-    badge: 'Biologi X',
-    title: 'LKPD 03: Aliran Energi dalam Ekosistem',
-    description:
-      'Menganalisis interaksi antar komponen ekosistem dan jaring-jaring makanan dalam lingkungan sekitar.',
-  },
-  {
-    image: 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=400',
-    badge: 'Biologi X',
-    title: 'LKPD 04: Plantae: Klasifikasi & Manfaat',
-    description:
-      'Mengelompokkan tumbuhan ke dalam divisio berdasarkan ciri-ciri umum dan siklus hidupnya.',
   },
 ]
 

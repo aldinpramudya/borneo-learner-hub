@@ -7,6 +7,7 @@ import Lkpd from './pages/Lkpd'
 import Glosarium from './pages/Glosarium'
 import ProfilPengembang from './pages/ProfilPengembang'
 import Footer from './components/Footer'
+import MateriDetail from './pages/MateriDetail'
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/materi-belajar" element={<MateriBelajar />} />
+          <Route path="/materi-belajar/:slug" element={<MateriDetail />} />          
           <Route path='/modul-ajar' element={<ModulAjar/>}/>
           <Route path="/lkpd" element={<Lkpd/>}/>
           <Route path="/glosarium" element={<Glosarium/>}/>
