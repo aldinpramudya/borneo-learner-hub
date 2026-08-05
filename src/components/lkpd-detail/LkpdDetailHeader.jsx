@@ -23,14 +23,6 @@ export default function LkpdDetailHeader({ title, kompetensiDasar }) {
         </p>
         <p className="text-sm text-gray-700 leading-relaxed">{kompetensiDasar}</p>
       </div>
-
-      <button
-        type="button"
-        className="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium px-5 py-3 rounded-lg transition-colors"
-      >
-        <Download className="w-4 h-4" />
-        Unduh LKPD (PDF)
-      </button>
     </section>
   )
 }

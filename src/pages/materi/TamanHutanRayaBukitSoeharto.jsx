@@ -1,84 +1,111 @@
-import DetailHero from '../../components/materi-detail/DetailHero'
-import FastFacts from '../../components/materi-detail/FastFacts'
-import ContentSection from '../../components/materi-detail/ContentSection'
-import PhotoGallery from '../../components/materi-detail/PhotoGallery'
-import DetailSidebar from '../../components/materi-detail/DetailSidebar'
-import VideoPlaylist from '../../components/materi-detail/VideoPlaylist'
-import ReferenceList from '../../components/materi-detail/ReferenceList'
+import DetailHero from "../../components/materi-detail/DetailHero";
+import FastFacts from "../../components/materi-detail/FastFacts";
+import ContentSection from "../../components/materi-detail/ContentSection";
+import PhotoGallery from "../../components/materi-detail/PhotoGallery";
+import DetailSidebar from "../../components/materi-detail/DetailSidebar";
+import VideoPlaylist from "../../components/materi-detail/VideoPlaylist";
+import ReferenceList from "../../components/materi-detail/ReferenceList";
+import LocationMap from "../../components/materi-detail/LocationMap";
+import Citation from "../../components/materi-detail/Citation";
 
-import imgBukitSoerharto from '../../assets/bukit-soeharto.jpg'
+import imgBukitSoerharto from "../../assets/bukit-soeharto.jpg";
+import imgOrangUtanKalimantan from "../../assets/bukit-soeharto/orangutan-kalimantan.jpg"
+import imgMeranti from "../../assets/bukit-soeharto/meranti.jpg"
+
+const mapData = {
+  title: "Taman Hutan Raya Bukit Soeharto",
+  address: "Kutai Kartanegara & Penajam Paser Utara, Kalimantan Timur",
+
+  embedUrl:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.2131050979538!2d116.97622890000001!3d-0.9979792!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2df6bb55587856b9%3A0xac2186fa8c59be5a!2sTaman%20Hutan%20Raya%20Bukit%20Soeharto!5e0!3m2!1sid!2sid!4v1785938651564!5m2!1sid!2sid",
+
+  googleMapsUrl: "https://maps.google.com/?q=Taman+Hutan+Raya+Bukit+Soeharto",
+};
 
 const facts = [
-  { label: 'Lokasi', value: 'Kutai Kartanegara & Penajam Paser Utara, Kalimantan Timur' },
-  { label: 'Luas Kawasan', value: '± 61.850 ha (SK 1991) / ± 67.766 ha (tata batas digital 2009)' },
-  { label: 'Status', value: 'Taman Hutan Raya (sejak 2004)' },
-  { label: 'Ekosistem Utama', value: 'Hutan Dipterokarpa Dataran Rendah' },
-  { label: 'Keanekaragaman Flora', value: '± 594 jenis tumbuhan' },
-  { label: 'Keanekaragaman Fauna', value: '± 149 jenis burung & satwa kunci lain' },
-  { label: 'Curah Hujan', value: '± 2.000 mm/tahun' },
-  { label: 'Suhu Udara', value: '29°C - 32°C' },
-]
+  {
+    label: "Lokasi",
+    value: "Kutai Kartanegara & Penajam Paser Utara, Kalimantan Timur",
+  },
+  {
+    label: "Luas Kawasan",
+    value: "± 61.850 ha (SK 1991) / ± 67.766 ha (tata batas digital 2009)",
+  },
+  { label: "Status", value: "Taman Hutan Raya (sejak 2004)" },
+  { label: "Ekosistem Utama", value: "Hutan Dipterokarpa Dataran Rendah" },
+  { label: "Keanekaragaman Flora", value: "± 594 jenis tumbuhan" },
+  {
+    label: "Keanekaragaman Fauna",
+    value: "± 149 jenis burung & satwa kunci lain",
+  },
+  { label: "Curah Hujan", value: "± 2.000 mm/tahun" },
+  { label: "Suhu Udara", value: "29°C - 32°C" },
+];
 
 const galleryImages = [
-  { src: imgBukitSoerharto, caption: 'Kanopi hutan dipterokarpa Bukit Soeharto' },
-  { src: imgBukitSoerharto, caption: 'Flora dominan: meranti, keruing, dan kapur' },
-  { src: imgBukitSoerharto, caption: 'Fauna khas: orangutan Kalimantan' },
-  { src: imgBukitSoerharto, caption: 'Lanskap pesisir Pantai Tanah Merah' },
-]
+  {
+    src: imgMeranti,
+    caption: "Flora khas : Meranti",
+  },
+  {
+    src: imgOrangUtanKalimantan,
+    caption: "Fauna khas: OrangUtan Kalimantan",
+  },
+];
 
 // Ganti url ini dengan link YouTube asli yang ingin kamu tampilkan
 const videos = [
   {
-    url: 'https://www.youtube.com/watch?v=KxfnOK2QErU',
-    title: 'Taman Hutan Raya Bukit Soeharto',
-    duration: '3:17',
+    url: "https://www.youtube.com/watch?v=KxfnOK2QErU",
+    title: "Taman Hutan Raya Bukit Soeharto",
+    duration: "3:17",
   },
   {
-    url: 'https://www.youtube.com/watch?v=7WWRFPKJnZc',
-    title: 'Bukit Soeharto: Taman Hutan Raya Sarat Misteri di Kutai Kartanegara | Menawarkan Pemandangan Memukau',
-    duration: '6:01',
+    url: "https://www.youtube.com/watch?v=7WWRFPKJnZc",
+    title:
+      "Bukit Soeharto: Taman Hutan Raya Sarat Misteri di Kutai Kartanegara | Menawarkan Pemandangan Memukau",
+    duration: "6:01",
   },
-]
+];
 
 // Ganti url ini dengan sumber rujukan asli
 const references = [
   {
-    type: 'jurnal',
-    title: 'Inventarisasi Flora dan Fauna Tahura Bukit Soeharto',
-    source: 'Ulin: Jurnal Hutan Tropis, 2024',
-    url: 'https://example.com',
+    id : 1,
+    type: "jurnal",
+    title: "Analysis of land cover change due to mining and its potential economic loss: A case study in the Bukit Soeharto Forest Park, East Kalimantan, Indonesia",
+    source: "Biodiversitas, Volume 24, Number 2, February 2023",
+    url: "https://drive.google.com/file/d/1kUUl3Gny84CZPoMEu_vBX5jInL4tbDPK/view?usp=sharing",
   },
   {
-    type: 'web',
-    title: 'Peraturan Gubernur Kalimantan Timur Nomor 35 Tahun 2018',
-    source: 'Pemerintah Provinsi Kalimantan Timur — Jasa Wisata Alam',
-    url: 'https://example.com',
+    id : 2,
+    type: "jurnal",
+    title: "Land Tenure of Forest Fringe Communities and Their Impact on Deforestation: A Case Study in Soeharto Forest Park",
+    source: "Jurnal Presipitasi Vol 20, No 2, 2023",
+    url: "https://drive.google.com/file/d/1U5I99NjvpSmIKt7nfGZdUQv2BaBY46oF/view?usp=sharing",
   },
   {
-    type: 'web',
-    title: 'Peraturan Gubernur Kalimantan Timur Nomor 39 Tahun 2019',
-    source: 'Organisasi dan Tata Kerja UPTD Tahura Bukit Soeharto',
-    url: 'https://example.com',
+    id : 3,
+    type: "jurnal",
+    title: "Review of Environmental Damage due to Illegal Coal Mining in Bukit Soeharto Forest Park in East Kalimantan Province",
+    source: "IJASTE Volume 1, Issue 3, 2023.",
+    url: "https://drive.google.com/file/d/1bnc2NAtxO3N_2ZIrRoYtDj11oZcxC2_P/view?usp=sharing",
   },
   {
-    type: 'pdf',
-    title: 'SK.577/Menhut-II/2009 — Penetapan Luas Kawasan',
-    source: 'Kementerian Kehutanan',
-    url: 'https://example.com',
+    id : 4,
+    type: "jurnal",
+    title: "Kajian strategi pengembangan Ekowisata Batu Dinding di Tahura Bukit Soeharto",
+    source: "Ulin - J Hut Trop Vol 8 (2): 483-492 September 2024",
+    url: "https://drive.google.com/file/d/1gwXxE1xm-yxZVbudLugRdFC5VFBZo6-i/view?usp=sharing",
   },
   {
-    type: 'jurnal',
-    title: 'Rehabilitasi Hutan Dipterokarpa dengan Pendekatan Taungya',
-    source: 'CIFOR & Universitas Mulawarman',
-    url: 'https://example.com',
+    id : 5,
+    type: "jurnal",
+    title: "VALUASI EKONOMI SUMBERDAYA ALAM TAMAN HUTAN RAYA BUKIT SOEHARTO DI PROVINSI KALIMANTAN TIMUR",
+    source: "JPSL Vol.(1)1: 38-46, Juli 2011",
+    url: "https://drive.google.com/file/d/1n7WoiRti26UTM7Ue47FvAjrCWqaXq3GK/view?usp=sharing",
   },
-  {
-    type: 'web',
-    title: 'Profil Bukit Soeharto Education Forest',
-    source: 'Fakultas Kehutanan, Universitas Mulawarman',
-    url: 'https://example.com',
-  },
-]
+];
 
 export default function TamanHutanRayaBukitSoeharto() {
   return (
@@ -105,6 +132,14 @@ export default function TamanHutanRayaBukitSoeharto() {
               <FastFacts facts={facts} />
             </div>
 
+            {/* Section: Lokasi */}
+            <LocationMap
+              title={mapData.title}
+              address={mapData.address}
+              embedUrl={mapData.embedUrl}
+              googleMapsUrl={mapData.googleMapsUrl}
+            />
+
             {/* Section: Materi */}
             <div id="materi" className="scroll-mt-24">
               {/* ===== 1. EKOLOGI DAN BIOGEOGRAFI HUTAN ===== */}
@@ -113,16 +148,17 @@ export default function TamanHutanRayaBukitSoeharto() {
                   Tipe Ekosistem
                 </h3>
                 <p>
-                  Tahura Bukit Soeharto memiliki bentang ekosistem yang beragam —
-                  mulai dari hutan campuran Dipterocarpaceae dataran rendah, hutan
-                  kerangas, hutan pantai, hutan rawa, hingga mosaik habitat dari
-                  wilayah pesisir sampai perbukitan. Pada bagian yang telah
-                  mengalami gangguan, tutupan alaminya berubah menjadi semak
-                  belukar, alang-alang, atau lahan terbuka. Keragaman ini
-                  menunjukkan bahwa Bukit Soeharto berfungsi penting sebagai
-                  kawasan penyangga kehidupan dan habitat berbagai jenis
-                  tumbuhan serta satwa.
+                  Tahura Bukit Soeharto memiliki bentang ekosistem yang beragam
+                  — mulai dari hutan campuran Dipterocarpaceae dataran rendah,
+                  hutan kerangas, hutan pantai, hutan rawa, hingga mosaik
+                  habitat dari wilayah pesisir sampai perbukitan. Pada bagian
+                  yang telah mengalami gangguan, tutupan alaminya berubah
+                  menjadi semak belukar, alang-alang, atau lahan terbuka.
+                  Keragaman ini menunjukkan bahwa Bukit Soeharto berfungsi
+                  penting sebagai kawasan penyangga kehidupan dan habitat
+                  berbagai jenis tumbuhan serta satwa. 
                 </p>
+                <Citation number={1} />
 
                 <h3 className="text-base font-semibold text-gray-900 mt-6 mb-2">
                   Keanekaragaman Flora & Fauna
@@ -134,11 +170,11 @@ export default function TamanHutanRayaBukitSoeharto() {
                   fauna burung tercatat sekitar <strong>149 spesies</strong>.
                   Kekayaan ini menegaskan peran Bukit Soeharto sebagai tempat
                   perlindungan plasma nutfah, sumber pembelajaran, sekaligus
-                  lokasi penelitian hutan tropis. Kawasan ini juga menjadi
-                  rumah bagi satwa-satwa kunci seperti orangutan Kalimantan,
-                  beruang madu, macan dahan, banteng, rusa sambar, owa, burung
-                  enggang, dan kuau — menegaskan fungsinya sebagai koridor
-                  keanekaragaman hayati di Kalimantan Timur.
+                  lokasi penelitian hutan tropis. Kawasan ini juga menjadi rumah
+                  bagi satwa-satwa kunci seperti orangutan Kalimantan, beruang
+                  madu, macan dahan, banteng, rusa sambar, owa, burung enggang,
+                  dan kuau — menegaskan fungsinya sebagai koridor keanekaragaman
+                  hayati di Kalimantan Timur.
                 </p>
 
                 <div className="grid sm:grid-cols-2 gap-6 mt-6">
@@ -175,7 +211,10 @@ export default function TamanHutanRayaBukitSoeharto() {
               </ContentSection>
 
               {/* ===== 2. KONDISI GEOGRAFIS DAN KLIMATOLOGI ===== */}
-              <ContentSection number="2" title="Kondisi Geografis dan Klimatologi">
+              <ContentSection
+                number="2"
+                title="Kondisi Geografis dan Klimatologi"
+              >
                 <h3 className="text-base font-semibold text-gray-900 mt-2 mb-2">
                   Letak Geografis
                 </h3>
@@ -183,24 +222,29 @@ export default function TamanHutanRayaBukitSoeharto() {
                   Tahura Bukit Soeharto berada di Provinsi Kalimantan Timur,
                   mencakup wilayah Kabupaten Kutai Kartanegara dan Kabupaten
                   Penajam Paser Utara, pada kisaran koordinat 0°49'–0°56'
-                  Lintang Selatan dan 117°00'–117°08' Bujur Timur. Letaknya
-                  yang berada di antara wilayah pesisir dan perbukitan
-                  membentuk variasi bentang alam serta kondisi habitat yang
-                  beragam.
+                  Lintang Selatan dan 117°00'–117°08' Bujur Timur. Letaknya yang
+                  berada di antara wilayah pesisir dan perbukitan membentuk
+                  variasi bentang alam serta kondisi habitat yang beragam.
                 </p>
 
                 <div className="grid sm:grid-cols-3 gap-4 mt-6">
                   <div className="bg-sky-50 rounded-xl p-4 text-center border border-sky-100">
                     <p className="text-2xl font-bold text-sky-900">2.000mm</p>
-                    <p className="text-xs text-sky-700 mt-1">Curah hujan rata-rata/tahun</p>
+                    <p className="text-xs text-sky-700 mt-1">
+                      Curah hujan rata-rata/tahun
+                    </p>
                   </div>
                   <div className="bg-sky-50 rounded-xl p-4 text-center border border-sky-100">
                     <p className="text-2xl font-bold text-sky-900">71–97%</p>
-                    <p className="text-xs text-sky-700 mt-1">Kelembapan udara</p>
+                    <p className="text-xs text-sky-700 mt-1">
+                      Kelembapan udara
+                    </p>
                   </div>
                   <div className="bg-sky-50 rounded-xl p-4 text-center border border-sky-100">
                     <p className="text-2xl font-bold text-sky-900">25–32°C</p>
-                    <p className="text-xs text-sky-700 mt-1">Kisaran suhu udara</p>
+                    <p className="text-xs text-sky-700 mt-1">
+                      Kisaran suhu udara
+                    </p>
                   </div>
                 </div>
 
@@ -210,38 +254,41 @@ export default function TamanHutanRayaBukitSoeharto() {
                   2.000–2.500 mm per tahun. Kelembapan udara juga bervariasi
                   antar-sub kawasan: sekitar 75–97% di tegakan nyamplung Pantai
                   Tanah Merah, sementara ringkasan studi rehabilitasi di Bukit
-                  Soeharto Education Forest mencatat rata-rata 71,3%. Suhu
-                  udara umumnya berkisar 29–32°C, sedikit lebih rendah di
-                  habitat pesisir Tanah Merah (25,4–31,7°C).
+                  Soeharto Education Forest mencatat rata-rata 71,3%. Suhu udara
+                  umumnya berkisar 29–32°C, sedikit lebih rendah di habitat
+                  pesisir Tanah Merah (25,4–31,7°C).
                 </p>
 
                 <h3 className="text-base font-semibold text-gray-900 mt-6 mb-2">
                   Karakteristik Tanah
                 </h3>
                 <p>
-                  Pada bagian daratan, jenis tanah yang banyak dijadikan
-                  rujukan adalah Ultisol — tanah yang cenderung masam dengan
-                  kesuburan relatif rendah. Sementara pada subkawasan Pantai
-                  Tanah Merah, tanah lebih banyak bertekstur pasir dengan pH
-                  sekitar 6,1–7,3. Karakteristik tanah Bukit Soeharto tidak
-                  bisa dijelaskan dengan satu tipe tunggal, karena dipengaruhi
-                  oleh posisi bentang alam, proses geologi, dan kondisi
-                  ekologis masing-masing subkawasan.
+                  Pada bagian daratan, jenis tanah yang banyak dijadikan rujukan
+                  adalah Ultisol — tanah yang cenderung masam dengan kesuburan
+                  relatif rendah. Sementara pada subkawasan Pantai Tanah Merah,
+                  tanah lebih banyak bertekstur pasir dengan pH sekitar 6,1–7,3.
+                  Karakteristik tanah Bukit Soeharto tidak bisa dijelaskan
+                  dengan satu tipe tunggal, karena dipengaruhi oleh posisi
+                  bentang alam, proses geologi, dan kondisi ekologis
+                  masing-masing subkawasan.
                 </p>
               </ContentSection>
 
               {/* ===== 3. EKONOMI LOKAL DAN PEMANFAATAN KAWASAN ===== */}
-              <ContentSection number="3" title="Ekonomi Lokal dan Pemanfaatan Kawasan">
+              <ContentSection
+                number="3"
+                title="Ekonomi Lokal dan Pemanfaatan Kawasan"
+              >
                 <h3 className="text-base font-semibold text-gray-900 mt-2 mb-2">
                   Komoditas Hutan
                 </h3>
                 <p>
                   Bukit Soeharto menghasilkan berbagai manfaat yang dapat
                   dikelompokkan menjadi hasil hutan kayu, hasil hutan bukan
-                  kayu, dan jasa lingkungan — meliputi kayu, kayu bakar,
-                  tanaman obat, rotan, buah-buahan, madu, sayuran, dan sumber
-                  air. Kawasan ini juga memberikan manfaat ekologis berupa
-                  serapan karbon dan pengendalian banjir.
+                  kayu, dan jasa lingkungan — meliputi kayu, kayu bakar, tanaman
+                  obat, rotan, buah-buahan, madu, sayuran, dan sumber air.
+                  Kawasan ini juga memberikan manfaat ekologis berupa serapan
+                  karbon dan pengendalian banjir.
                 </p>
 
                 <h3 className="text-base font-semibold text-gray-900 mt-6 mb-2">
@@ -252,15 +299,18 @@ export default function TamanHutanRayaBukitSoeharto() {
                   wisata alam, penelitian, pendidikan kehutanan, rehabilitasi,
                   dan pengembangan bioenergi berbasis restorasi. Pemerintah
                   Provinsi Kalimantan Timur telah mengatur penyediaan jasa
-                  wisata alam melalui Peraturan Gubernur Kalimantan Timur
-                  Nomor 35 Tahun 2018. Di sisi lain, kegiatan pertambangan dan
-                  alih fungsi lahan lain tercatat sebagai bentuk pemanfaatan
-                  yang tidak sesuai dengan fungsi konservasi kawasan.
+                  wisata alam melalui Peraturan Gubernur Kalimantan Timur Nomor
+                  35 Tahun 2018. Di sisi lain, kegiatan pertambangan dan alih
+                  fungsi lahan lain tercatat sebagai bentuk pemanfaatan yang
+                  tidak sesuai dengan fungsi konservasi kawasan.
                 </p>
               </ContentSection>
 
               {/* ===== 4. ASPEK KONSERVASI DAN KEBIJAKAN/HUKUM ===== */}
-              <ContentSection number="4" title="Aspek Konservasi dan Kebijakan/Hukum">
+              <ContentSection
+                number="4"
+                title="Aspek Konservasi dan Kebijakan/Hukum"
+              >
                 <h3 className="text-base font-semibold text-gray-900 mt-2 mb-2">
                   Program Restorasi Lahan
                 </h3>
@@ -287,10 +337,10 @@ export default function TamanHutanRayaBukitSoeharto() {
                   fungsi kawasan. Studi periode 2015–2020 mencatat bahwa lahan
                   yang tidak sesuai fungsi mencapai sekitar 32,38% dari total
                   area kajian. Pada area Bukit Soeharto Research and Education
-                  Forest, kategori pertambangan meningkat hingga sekitar
-                  702,86 hektare pada tahun 2022, sedangkan lahan terbuka
-                  mencapai sekitar 677,47 hektare — angka ini berlaku untuk
-                  area penelitian tertentu, bukan mewakili seluruh Tahura.
+                  Forest, kategori pertambangan meningkat hingga sekitar 702,86
+                  hektare pada tahun 2022, sedangkan lahan terbuka mencapai
+                  sekitar 677,47 hektare — angka ini berlaku untuk area
+                  penelitian tertentu, bukan mewakili seluruh Tahura.
                 </p>
 
                 <h3 className="text-base font-semibold text-gray-900 mt-6 mb-2">
@@ -300,35 +350,47 @@ export default function TamanHutanRayaBukitSoeharto() {
                   <li className="ml-4">
                     <span className="absolute -left-[7px] w-3 h-3 bg-emerald-500 rounded-full" />
                     <p className="text-sm text-gray-500">1982</p>
-                    <p className="text-gray-800">Ditunjuk sebagai kawasan hutan lindung.</p>
+                    <p className="text-gray-800">
+                      Ditunjuk sebagai kawasan hutan lindung.
+                    </p>
                   </li>
                   <li className="ml-4">
                     <span className="absolute -left-[7px] w-3 h-3 bg-emerald-500 rounded-full" />
                     <p className="text-sm text-gray-500">1987</p>
-                    <p className="text-gray-800">Sebagian kawasan diubah menjadi hutan wisata; wilayah diperluas.</p>
+                    <p className="text-gray-800">
+                      Sebagian kawasan diubah menjadi hutan wisata; wilayah
+                      diperluas.
+                    </p>
                   </li>
                   <li className="ml-4">
                     <span className="absolute -left-[7px] w-3 h-3 bg-emerald-500 rounded-full" />
                     <p className="text-sm text-gray-500">1991</p>
-                    <p className="text-gray-800">Ditetapkan sebagai Hutan Wisata Bukit Soeharto, luas ± 61.850 ha.</p>
+                    <p className="text-gray-800">
+                      Ditetapkan sebagai Hutan Wisata Bukit Soeharto, luas ±
+                      61.850 ha.
+                    </p>
                   </li>
                   <li className="ml-4">
                     <span className="absolute -left-[7px] w-3 h-3 bg-emerald-500 rounded-full" />
                     <p className="text-sm text-gray-500">2004</p>
-                    <p className="text-gray-800">Fungsi kawasan berubah menjadi Taman Hutan Raya.</p>
+                    <p className="text-gray-800">
+                      Fungsi kawasan berubah menjadi Taman Hutan Raya.
+                    </p>
                   </li>
                   <li className="ml-4">
                     <span className="absolute -left-[7px] w-3 h-3 bg-emerald-500 rounded-full" />
                     <p className="text-sm text-gray-500">2009</p>
                     <p className="text-gray-800">
-                      Penghitungan ulang digital melalui SK.577/Menhut-II/2009 mencatat luas ± 67.766 ha.
+                      Penghitungan ulang digital melalui SK.577/Menhut-II/2009
+                      mencatat luas ± 67.766 ha.
                     </p>
                   </li>
                   <li className="ml-4">
                     <span className="absolute -left-[7px] w-3 h-3 bg-emerald-500 rounded-full" />
                     <p className="text-sm text-gray-500">2019</p>
                     <p className="text-gray-800">
-                      Peraturan Gubernur Kaltim No. 39/2019 mengatur organisasi dan tata kerja UPTD Tahura.
+                      Peraturan Gubernur Kaltim No. 39/2019 mengatur organisasi
+                      dan tata kerja UPTD Tahura.
                     </p>
                   </li>
                 </ol>
@@ -362,5 +424,5 @@ export default function TamanHutanRayaBukitSoeharto() {
         </div>
       </div>
     </div>
-  )
+  );
 }
