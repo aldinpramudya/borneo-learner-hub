@@ -16,7 +16,7 @@ const facts = [
   { label: 'Keanekaragaman Flora', value: '± 594 jenis tumbuhan' },
   { label: 'Keanekaragaman Fauna', value: '± 149 jenis burung & satwa kunci lain' },
   { label: 'Curah Hujan', value: '± 2.000 mm/tahun' },
-  { label: 'Suhu Udara', value: '29°C – 32°C' },
+  { label: 'Suhu Udara', value: '29°C - 32°C' },
 ]
 
 const galleryImages = [
