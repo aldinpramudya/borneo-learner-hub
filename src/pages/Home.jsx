@@ -30,7 +30,7 @@ const features = [
   {
     icon: <Video className="w-6 h-6 text-blue-600" />,
     iconBg: "#DBEAFE",
-    title: "Video Pembelajaran",
+    title: "Video Edukatif",
     description:
       "Visualisasi konsep kompleks oleh instruktur berpengalaman dalam format video HD.",
   },
@@ -44,16 +44,16 @@ const features = [
   {
     icon: <FileText className="w-6 h-6" style={{ color: "#2E7D32" }} />,
     iconBg: "#2E7D3220",
-    title: "Modul Ajar PDF",
+    title: "Modul Ajar",
     description:
       "Unduh modul standar nasional untuk belajar mandiri kapan saja dan di mana saja.",
   },
   {
     icon: <Users className="w-6 h-6 text-indigo-600" />,
     iconBg: "#E0E7FF",
-    title: "Diskusi Kolaboratif",
+    title: "LKPD Interaktif",
     description:
-      "Berinteraksi dengan sesama pelajar untuk memecahkan masalah pembelajaran bersama.",
+      "Ulas kembali apa yang telah dipelajari dengan kuisioner",
   },
   {
     icon: <Library className="w-6 h-6 text-slate-600" />,

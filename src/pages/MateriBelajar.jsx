@@ -101,7 +101,7 @@ return (
         >
           <div className="max-w-xl">
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-3">
-              Materi Belajar
+              Hutan Tropis Kalimantan Timur
             </h1>
             <p className="text-green-100 text-sm sm:text-base leading-relaxed">
               Temukan materi belajar berkualitas yang disusun khusus
