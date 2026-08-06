@@ -9,8 +9,8 @@ import LocationMap from "../../components/materi-detail/LocationMap";
 import Citation from "../../components/materi-detail/Citation";
 
 import imgBukitSoerharto from "../../assets/bukit-soeharto.jpg";
-import imgOrangUtanKalimantan from "../../assets/bukit-soeharto/orangutan-kalimantan.jpg"
-import imgMeranti from "../../assets/bukit-soeharto/meranti.jpg"
+import imgOrangUtanKalimantan from "../../assets/bukit-soeharto/orangutan-kalimantan.jpg";
+import imgMeranti from "../../assets/bukit-soeharto/meranti.jpg";
 
 const mapData = {
   title: "Taman Hutan Raya Bukit Soeharto",
@@ -31,17 +31,17 @@ const facts = [
     label: "Luas Kawasan",
     value: "± 61.850 ha (SK 1991) / ± 67.766 ha (tata batas digital 2009)",
   },
-  { 
-    label: "Status", 
-    value: "Taman Hutan Raya (sejak 2004)"
+  {
+    label: "Status",
+    value: "Taman Hutan Raya (sejak 2004)",
   },
-  { 
-    label: "Ekosistem Utama", 
-    value: "Hutan Dipterokarpa Dataran Rendah" 
+  {
+    label: "Ekosistem Utama",
+    value: "Hutan Dipterokarpa Dataran Rendah",
   },
-  { 
+  {
     label: "Keanekaragaman Flora",
-    value: "± 594 jenis tumbuhan" 
+    value: "± 594 jenis tumbuhan",
   },
   {
     label: "Keanekaragaman Fauna",
@@ -80,39 +80,67 @@ const videos = [
 // Ganti url ini dengan sumber rujukan asli
 const references = [
   {
-    id : 1,
+    id: 1,
     type: "jurnal",
-    title: "Analysis of land cover change due to mining and its potential economic loss: A case study in the Bukit Soeharto Forest Park, East Kalimantan, Indonesia",
+    title:
+      "Analysis of land cover change due to mining and its potential economic loss: A case study in the Bukit Soeharto Forest Park, East Kalimantan, Indonesia",
     source: "Biodiversitas, Volume 24, Number 2, February 2023",
     url: "https://drive.google.com/file/d/1kUUl3Gny84CZPoMEu_vBX5jInL4tbDPK/view?usp=sharing",
   },
   {
-    id : 2,
+    id: 2,
     type: "jurnal",
-    title: "Land Tenure of Forest Fringe Communities and Their Impact on Deforestation: A Case Study in Soeharto Forest Park",
+    title:
+      "Land Tenure of Forest Fringe Communities and Their Impact on Deforestation: A Case Study in Soeharto Forest Park",
     source: "Jurnal Presipitasi Vol 20, No 2, 2023",
     url: "https://drive.google.com/file/d/1U5I99NjvpSmIKt7nfGZdUQv2BaBY46oF/view?usp=sharing",
   },
   {
-    id : 3,
+    id: 3,
     type: "jurnal",
-    title: "Review of Environmental Damage due to Illegal Coal Mining in Bukit Soeharto Forest Park in East Kalimantan Province",
+    title:
+      "Review of Environmental Damage due to Illegal Coal Mining in Bukit Soeharto Forest Park in East Kalimantan Province",
     source: "IJASTE Volume 1, Issue 3, 2023.",
     url: "https://drive.google.com/file/d/1bnc2NAtxO3N_2ZIrRoYtDj11oZcxC2_P/view?usp=sharing",
   },
   {
-    id : 4,
+    id: 4,
     type: "jurnal",
-    title: "Kajian strategi pengembangan Ekowisata Batu Dinding di Tahura Bukit Soeharto",
+    title:
+      "Kajian strategi pengembangan Ekowisata Batu Dinding di Tahura Bukit Soeharto",
     source: "Ulin - J Hut Trop Vol 8 (2): 483-492 September 2024",
     url: "https://drive.google.com/file/d/1gwXxE1xm-yxZVbudLugRdFC5VFBZo6-i/view?usp=sharing",
   },
   {
-    id : 5,
+    id: 5,
     type: "jurnal",
-    title: "VALUASI EKONOMI SUMBERDAYA ALAM TAMAN HUTAN RAYA BUKIT SOEHARTO DI PROVINSI KALIMANTAN TIMUR",
+    title:
+      "VALUASI EKONOMI SUMBERDAYA ALAM TAMAN HUTAN RAYA BUKIT SOEHARTO DI PROVINSI KALIMANTAN TIMUR",
     source: "JPSL Vol.(1)1: 38-46, Juli 2011",
     url: "https://drive.google.com/file/d/1n7WoiRti26UTM7Ue47FvAjrCWqaXq3GK/view?usp=sharing",
+  },
+];
+
+const links = [
+  {
+    type: "website",
+    label: "Instagram UPTD Tahura Bukit Soeharto",
+    url: "https://www.instagram.com/uptd_tbs?igsh=MWRjbzZmemhrampodg==",
+  },
+  {
+    type: "website",
+    label: "Instagram Dinas Kehutanan Provinsi Kaltim",
+    url: "https://www.instagram.com/dishut_kaltim?igsh=MWY0ZnU4dDk0YjNzcQ==",
+  },
+  {
+    type: "website",
+    label: "Website Kementrian Kehutanan KSDAE",
+    url: "https://ksdae.kehutanan.go.id",
+  },
+  {
+    type: "website",
+    label: "Website Dinas Kehutanan Provinsi Kaltim",
+    url: "https://dishut.kaltimprov.go.id/",
   },
 ];
 
@@ -125,12 +153,7 @@ export default function TamanHutanRayaBukitSoeharto() {
         metaText="20 Menit Baca"
         title="Taman Hutan Raya Bukit Soeharto"
         intro="Menyelami ekologi, geografis, ekonomi, dan upaya konservasi kawasan hutan hujan tropis yang menjadi paru-paru Kalimantan Timur."
-        links = {[
-           { type: 'website', label: 'Instagram UPTD Tahura Bukit Soeharto', url: 'https://www.instagram.com/uptd_tbs?igsh=MWRjbzZmemhrampodg==' },
-           { type: 'website', label: 'Instagram Dinas Kehutanan Provinsi Kaltim', url: 'https://www.instagram.com/dishut_kaltim?igsh=MWY0ZnU4dDk0YjNzcQ==' },
-           { type: 'website', label: 'Website Kementrian Kehutanan KSDAE', url: 'https://ksdae.kehutanan.go.id' },
-           { type: 'website', label: 'Website Dinas Kehutanan Provinsi Kaltim', url: 'https://dishut.kaltimprov.go.id/' },
-        ]}
+        links={links}
       />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8 py-10 sm:py-14">
@@ -171,7 +194,7 @@ export default function TamanHutanRayaBukitSoeharto() {
                   menjadi semak belukar, alang-alang, atau lahan terbuka.
                   Keragaman ini menunjukkan bahwa Bukit Soeharto berfungsi
                   penting sebagai kawasan penyangga kehidupan dan habitat
-                  berbagai jenis tumbuhan serta satwa. 
+                  berbagai jenis tumbuhan serta satwa.
                 </p>
                 <Citation number={1} />
 
