@@ -5,7 +5,7 @@ const ICONS = {
   website: Globe,
 }
 
-export default function DetailHero({ image, bab, metaText, title, intro }) {
+export default function DetailHero({ image, bab, metaText, title, intro , links}) {
   return (
     <section className="relative">
       <div className="h-64 sm:h-80 md:h-[26rem] w-full">
