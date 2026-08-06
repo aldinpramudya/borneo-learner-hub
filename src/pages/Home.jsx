@@ -115,13 +115,13 @@ export default function Home() {
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4 justify-center md:justify-start mb-8">
-              <button
-                type="button"
+              <Link
+                to={`/materi-belajar`}
                 className="w-full sm:w-auto px-6 py-3 rounded-lg text-white font-medium transition-opacity hover:opacity-90"
                 style={{ backgroundColor: "#2E7D32" }}
               >
                 Mulai Belajar Sekarang
-              </button>
+              </Link>
             </div>
           </div>
 

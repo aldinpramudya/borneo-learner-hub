@@ -125,6 +125,12 @@ export default function TamanHutanRayaBukitSoeharto() {
         metaText="20 Menit Baca"
         title="Taman Hutan Raya Bukit Soeharto"
         intro="Menyelami ekologi, geografis, ekonomi, dan upaya konservasi kawasan hutan hujan tropis yang menjadi paru-paru Kalimantan Timur."
+        links = {[
+           { type: 'website', label: 'Instagram UPTD Tahura Bukit Soeharto', url: 'https://www.instagram.com/uptd_tbs?igsh=MWRjbzZmemhrampodg==' },
+           { type: 'website', label: 'Instagram Dinas Kehutanan Provinsi Kaltim', url: 'https://www.instagram.com/dishut_kaltim?igsh=MWY0ZnU4dDk0YjNzcQ==' },
+           { type: 'website', label: 'Website Kementrian Kehutanan KSDAE', url: 'https://ksdae.kehutanan.go.id' },
+           { type: 'website', label: 'Website Dinas Kehutanan Provinsi Kaltim', url: 'https://dishut.kaltimprov.go.id/' },
+        ]}
       />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8 py-10 sm:py-14">

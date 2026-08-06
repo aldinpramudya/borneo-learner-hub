@@ -1,5 +1,9 @@
 import { Link } from 'react-router-dom'
-import { ArrowLeft, Clock } from 'lucide-react'
+import { ArrowLeft, Clock, Globe } from 'lucide-react'
+
+const ICONS = {
+  website: Globe,
+}
 
 export default function DetailHero({ image, bab, metaText, title, intro }) {
   return (
@@ -39,6 +43,25 @@ export default function DetailHero({ image, bab, metaText, title, intro }) {
             <p className="text-white/90 text-sm sm:text-base mt-3 max-w-2xl leading-relaxed">
               {intro}
             </p>
+          )}
+          {links && links.length > 0 && (
+            <div className="flex flex-wrap items-center gap-2 mt-4">
+              {links.map((link, idx) => {
+                const Icon = ICONS[link.type] || ICONS.default
+                return (
+                  <a
+                    key={idx}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-xs sm:text-sm text-white bg-white/15 hover:bg-white/25 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20 transition-colors"
+                  >
+                    <Icon className="w-3.5 h-3.5" />
+                    {link.label}
+                  </a>
+                )
+              })}
+            </div>
           )}
         </div>
       </div>
