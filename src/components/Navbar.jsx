@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import logo from "../assets/logo-borneo-learner-bg.png";
+import logoUm from "../assets/um_logo.png";
 
 const menuItems = [
   { to: "/", label: "Home", end: true },
@@ -36,6 +37,11 @@ export default function Navbar() {
           <img
             src={logo}
             alt="Borneo Learner Hub"
+            className="h-9 w-9 sm:h-10 sm:w-10 object-contain"
+          />
+          <img
+            src={logoUm}
+            alt="Logo UM"
             className="h-9 w-9 sm:h-10 sm:w-10 object-contain"
           />
           <span className="font-bold text-[#2E7D32] text-sm sm:text-base leading-tight">

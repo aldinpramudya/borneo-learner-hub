@@ -48,7 +48,7 @@ export default function EkosistemLkpd() {
       <LkpdDetailHeader
         badge="Biologi X"
         title="LKPD 01 : Ekosistem"
-        kompetensiDasar="Menganalisis komponen ekosistem serta interaksi antara komponen biotik dan abiotik."
+        kompetensiDasar="Mengorientasi Murid Kepada Masalah: Fakta Penting, Pertanyaan, dan Rumusan Masalah"
       />
 
       <div className="max-w-5xl mx-auto px-4 md:px-6 mt-8 space-y-6">

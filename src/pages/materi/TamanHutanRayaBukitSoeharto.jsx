@@ -25,15 +25,24 @@ const mapData = {
 const facts = [
   {
     label: "Lokasi",
-    value: "Kutai Kartanegara & Penajam Paser Utara, Kalimantan Timur",
+    value: "Jalan Poros Samarinda-Balikpapan",
   },
   {
     label: "Luas Kawasan",
     value: "± 61.850 ha (SK 1991) / ± 67.766 ha (tata batas digital 2009)",
   },
-  { label: "Status", value: "Taman Hutan Raya (sejak 2004)" },
-  { label: "Ekosistem Utama", value: "Hutan Dipterokarpa Dataran Rendah" },
-  { label: "Keanekaragaman Flora", value: "± 594 jenis tumbuhan" },
+  { 
+    label: "Status", 
+    value: "Taman Hutan Raya (sejak 2004)"
+  },
+  { 
+    label: "Ekosistem Utama", 
+    value: "Hutan Dipterokarpa Dataran Rendah" 
+  },
+  { 
+    label: "Keanekaragaman Flora",
+    value: "± 594 jenis tumbuhan" 
+  },
   {
     label: "Keanekaragaman Fauna",
     value: "± 149 jenis burung & satwa kunci lain",

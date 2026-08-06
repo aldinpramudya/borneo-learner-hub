@@ -19,7 +19,7 @@ export default function LkpdDetailHeader({ title, kompetensiDasar }) {
 
       <div className="bg-green-50 border border-green-100 rounded-xl p-4 sm:p-5 mb-6">
         <p className="text-[11px] font-semibold text-green-700 tracking-wide mb-1.5">
-          KOMPETENSI DASAR
+          LKPD 01
         </p>
         <p className="text-sm text-gray-700 leading-relaxed">{kompetensiDasar}</p>
       </div>
